@@ -108,7 +108,7 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] fgts-pode-usar-para-financiamento-estudantil — hipóteses de uso do saldo do FGTS fora da casa própria e da aposentadoria (quando a lei permite)
 - [x] fgts-correcao-pela-inflacao-stf — decisão do STF (ADI 5090) que garante correção mínima do FGTS pela inflação (IPCA), desde 17/06/2024, sem retroatividade
 - [x] fgts-aprendiz-como-funciona — alíquota reduzida de 2% (Lei 10.097/2000, art. 15 §7º da Lei 8.036/90) para o contrato de aprendizagem, exemplo de cálculo e quando dá para sacar
-- [ ] fgts-sobre-decimo-terceiro-e-ferias — a base de cálculo do FGTS inclui o 13º e o terço de férias; exemplo de depósito sobre essas verbas e prazo de recolhimento
+- [x] fgts-sobre-decimo-terceiro-e-ferias — a base de cálculo do FGTS inclui o 13º e o terço de férias; exemplo de depósito sobre essas verbas e prazo de recolhimento
 - [ ] multa-do-artigo-467-clt-verbas-incontroversas — a multa de 50% sobre as verbas rescisórias não pagas/não contestadas na primeira audiência (art. 467 da CLT), diferença da multa do art. 477
 
 ## INSS e aposentadoria (categoria: inss)
