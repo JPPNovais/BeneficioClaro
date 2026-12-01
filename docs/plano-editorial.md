@@ -92,6 +92,7 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] intervalo-intrajornada-regras-e-pagamento — quanto tempo de intervalo por lei (15 min ou 1h-2h conforme a jornada), redução para 30 min por acordo coletivo (art. 611-A, Tema 1046 do STF) e o pagamento indenizatório pós-reforma (art. 71, §4º) x Súmula 437 do TST para contratos anteriores a 11/11/2017 `[outros-direitos]`
 - [x] feriado-trabalhado-direitos — trabalhar em domingo ou feriado sem escala de revezamento: folga compensatória x pagamento em dobro (Súmula 146 do TST), diferença para quem já tem DSR aos domingos `[outros-direitos]`
 - [x] registro-de-ponto-obrigatorio-regras — quem é obrigado a bater ponto (empresas com mais de 20 empregados, art. 74 da CLT), ponto eletrônico x manual x por exceção, e o que fazer se a empresa não registra ou registra errado `[outros-direitos]`
+- [x] multa-do-artigo-467-clt-verbas-incontroversas — a multa de 50% sobre as verbas rescisórias não pagas/não contestadas na primeira audiência (art. 467 da CLT), diferença da multa do art. 477. Publicado em `trabalho` (subtópico `rescisao`), não em `fgts` — o item estava arquivado na seção errada do backlog: o tema não tem relação com FGTS `[rescisao]`
 
 ## FGTS (categoria: fgts)
 
@@ -109,7 +110,6 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] fgts-correcao-pela-inflacao-stf — decisão do STF (ADI 5090) que garante correção mínima do FGTS pela inflação (IPCA), desde 17/06/2024, sem retroatividade
 - [x] fgts-aprendiz-como-funciona — alíquota reduzida de 2% (Lei 10.097/2000, art. 15 §7º da Lei 8.036/90) para o contrato de aprendizagem, exemplo de cálculo e quando dá para sacar
 - [x] fgts-sobre-decimo-terceiro-e-ferias — a base de cálculo do FGTS inclui o 13º e o terço de férias; exemplo de depósito sobre essas verbas e prazo de recolhimento
-- [ ] multa-do-artigo-467-clt-verbas-incontroversas — a multa de 50% sobre as verbas rescisórias não pagas/não contestadas na primeira audiência (art. 467 da CLT), diferença da multa do art. 477
 
 ## INSS e aposentadoria (categoria: inss)
 
