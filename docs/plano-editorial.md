@@ -130,7 +130,7 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] aposentadoria-especial-quem-tem-direito — exposição a agentes nocivos (15/20/25 anos), regra de pontos pós-EC 103/2019, PPP/LTCAT como prova e valor do benefício `[inss]`
 - [x] prazo-revisao-beneficio-inss-decadencia — prazo de decadência de 10 anos para pedir revisão do cálculo do benefício já concedido (art. 103 da Lei 8.213/91), por que não vale para indeferimento/cessação (STF, ADI 6.096), a tese pendente do "10+10" no STJ (Tema 1.370) e como pedir pelo Meu INSS `[inss]`
 - [x] pericia-medica-inss-como-funciona — como funciona a perícia médica do INSS (presencial e por análise documental), o que levar e o que fazer se for negada `[inss]`
-- [ ] quanto-tempo-demora-analise-beneficio-inss — prazo legal de 45 dias para análise do pedido (Lei 8.213/91, art. 41-A), o que fazer se atrasar e como acompanhar pelo Meu INSS `[inss]`
+- [x] quanto-tempo-demora-analise-beneficio-inss — prazo legal de 45 dias para análise do pedido (Lei 8.213/91, art. 41-A), o que fazer se atrasar e como acompanhar pelo Meu INSS `[inss]`
 
 ## Finanças do dia a dia (categoria: financas)
 

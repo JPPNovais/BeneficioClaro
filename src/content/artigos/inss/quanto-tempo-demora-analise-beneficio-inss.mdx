@@ -1,0 +1,105 @@
+---
+title: "Quanto tempo o INSS demora para analisar o benefício?"
+slug: "quanto-tempo-demora-analise-beneficio-inss"
+categoria: "inss"
+capa: "../../../assets/covers/quanto-tempo-demora-analise-beneficio-inss.png"
+capaAlt: "Arte do Benefício Claro sobre o prazo do INSS para analisar um benefício"
+description: "A lei dá ao INSS até 45 dias para decidir o pedido de benefício. Veja o prazo oficial, o tempo médio real em 2026 e o que fazer se passar do prazo."
+respostaRapida: "Pela Lei 8.213/91 (art. 41-A), o INSS tem até 45 dias, contados da entrega completa dos documentos, para fazer o primeiro pagamento do benefício. Na prática, em 2026 a média nacional de análise está em torno de 35 dias, variando por tipo de benefício. Se passar do prazo sem exigência pendente, você pode reclamar na Ouvidoria (135) e, se não resolver, buscar a Justiça Federal ou a Defensoria Pública."
+dataPublicacao: 2026-12-04
+dataAtualizacao: 2026-12-04
+autor: "redacao"
+revisado: true
+tags:
+  - "INSS"
+  - "Meu INSS"
+  - "prazo"
+  - "benefício previdenciário"
+  - "aposentadoria"
+fontesOficiais:
+  - label: "Lei nº 8.213/1991 (texto consolidado), art. 41-A — prazo de 45 dias para o primeiro pagamento do benefício"
+    href: "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+  - label: "gov.br/INSS — Portal de Transparência Previdenciária (fila e tempo médio de análise, dados mensais)"
+    href: "https://www.gov.br/inss/pt-br/portal-de-transparencia"
+  - label: "gov.br/INSS — Acordo entre INSS, MPF e Defensoria Pública da União sobre prazos de análise"
+    href: "https://www.gov.br/inss/pt-br/noticias/acordos/inss-e-ministerio-publico-federal-firmaram-acordo-que-fixa-prazos-para-analises-e-concessoes-de-beneficios"
+  - label: "gov.br — Central de Atendimento 135 (reclamações e Ouvidoria)"
+    href: "https://www.gov.br/previdencia/pt-br/canais_atendimento/central-135"
+referencias:
+  - label: "Meutudo — espera por benefícios do INSS diminui 59% em 2026"
+    href: "https://meutudo.com.br/blog/noticias/2026/08/26/espera-por-beneficios-do-inss-diminui-59-em-2026-saiba-onde-ver-seu-pedido/"
+  - label: "Agência Brasil — STF confirma acordo com novos prazos para INSS analisar benefícios"
+    href: "https://agenciabrasil.ebc.com.br/justica/noticia/2021-02/stf-confirma-acordo-com-novos-prazos-para-inss-analisar-beneficios"
+faq:
+  - pergunta: "O prazo de 45 dias conta a partir de quando?"
+    resposta: "A partir do dia em que você entrega toda a documentação exigida para aquele benefício — não necessariamente do dia em que abriu o requerimento. Se o INSS pede um documento a mais (a chamada 'exigência') e você só entrega depois, o prazo para a decisão passa a contar da entrega completa, não do protocolo inicial."
+  - pergunta: "Caí em exigência. Isso para o relógio do prazo?"
+    resposta: "Sim, na prática. Enquanto o pedido está com status 'em exigência' no Meu INSS, o prazo de análise fica suspenso esperando você enviar o documento pedido. Você tem, em geral, até 30 dias corridos a partir da ciência da exigência para cumprir — perder esse prazo pode levar ao indeferimento por não cumprimento de exigência, mas dá para pedir um novo requerimento ou, em alguns casos, prorrogação."
+  - pergunta: "Se o INSS não responder em 45 dias, o benefício é aprovado automaticamente?"
+    resposta: "Não. A lei fixa o prazo, mas não existe aprovação automática por silêncio administrativo no regime geral. Passado o prazo sem decisão e sem exigência pendente, o caminho é cobrar: primeiro pela Ouvidoria (Central 135 ou Meu INSS), e, se não resolver, procurar a Defensoria Pública da União ou um advogado para avaliar um mandado de segurança ou ação na Justiça Federal."
+  - pergunta: "Todo tipo de benefício tem o mesmo prazo de 45 dias?"
+    resposta: "A lei geral fala em 45 dias, mas um acordo judicial entre INSS, Ministério Público Federal e Defensoria Pública, homologado pelo STF, detalhou prazos específicos por tipo e complexidade de benefício — em alguns casos chegando a 90 dias. Como esse tipo de acordo pode ser revisto, o prazo exato do seu caso aparece no Meu INSS, junto com a data de entrada do requerimento; vale conferir ali em vez de assumir só pela regra geral."
+  - pergunta: "Qual é o tempo médio real de espera em 2026?"
+    resposta: "Segundo o Portal de Transparência Previdenciária do INSS, em agosto de 2026 o tempo médio nacional de análise estava em cerca de 35 dias, dentro do prazo legal — com salário-maternidade por volta de 11 dias, benefícios por incapacidade (como o auxílio-doença) por volta de 30 dias, aposentadorias por volta de 33 dias e benefícios assistenciais (como o BPC) em torno de 65 dias. Esses números mudam todo mês; confira o dado atualizado no próprio portal."
+  - pergunta: "Demora é a mesma coisa que fila?"
+    resposta: "Não. A fila é o total de requerimentos pendentes de decisão em todo o país num momento específico — e caiu bastante em 2026. O tempo médio de análise é quanto tempo, em dias, um pedido específico leva entre a entrada e a decisão. Os dois indicadores andam juntos, mas não são a mesma medida: pode haver fila grande com análise rápida (processos simples, mais peritos) ou fila pequena com análise lenta (caso mais complexo)."
+---
+
+import Alert from "@components/feedback/Alert.astro";
+
+Pediu um benefício no Meu INSS e está contando os dias até a resposta? A lei dá um limite claro para isso. Veja qual é o prazo oficial, o que pode pausar essa contagem e o que fazer, na prática, se o INSS passar do prazo sem decidir.
+
+## Qual é o prazo legal para o INSS decidir
+
+O [art. 41-A da Lei nº 8.213/1991](https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm) determina que **o primeiro pagamento do benefício deve ser feito em até 45 dias** a partir da data em que o segurado entrega toda a documentação necessária para a concessão. Na prática, isso funciona como o prazo máximo para o INSS analisar o pedido e decidir — conceder ou negar — porque não existe sentido em "pagar" sem ter decidido antes.
+
+Um ponto importante: a contagem começa na **entrega completa da documentação**, não necessariamente no dia em que você abriu o requerimento no Meu INSS. Se falta algum documento e o INSS pede complemento (a chamada "exigência"), o prazo de 45 dias é contado de novo a partir do dia em que você entrega o que foi pedido.
+
+<Alert tone="info" title="A regra pode variar por tipo de benefício">
+  Em fevereiro de 2021, o Supremo Tribunal Federal homologou um acordo judicial entre o INSS, o Ministério Público Federal e a Defensoria Pública da União que detalhou prazos específicos por tipo e grau de complexidade de benefício — em alguns casos, de até 90 dias. Como esse tipo de acordo pode ser revisado com o tempo, a referência mais segura para o seu caso específico é o próprio Meu INSS, que mostra a data de entrada do requerimento e o andamento da análise.
+</Alert>
+
+## O que é "cair em exigência" e como isso afeta o prazo
+
+Quando o INSS identifica que falta algum documento ou informação, o requerimento muda de status para **"em exigência"** no Meu INSS. Isso não é uma negativa — é um pedido de complemento. Só que, na prática, o prazo de análise fica suspenso enquanto você não responde.
+
+- Você recebe uma notificação (pelo Meu INSS, e-mail ou carta) explicando o que falta.
+- O prazo padrão para cumprir a exigência é de **30 dias corridos**, contados da data em que você teve ciência do pedido.
+- Se não cumprir no prazo, o requerimento pode ser **indeferido por não cumprimento de exigência** — o que é diferente de ser negado pelo mérito (ou seja, não significa que você não tem direito, só que o processo foi encerrado por falta de resposta).
+- Dá para pedir mais tempo antes do prazo vencer, com justificativa, e também dá para abrir um novo requerimento depois, caso o prazo tenha passado.
+
+Por isso, o primeiro passo se a análise está demorando é **checar o status no Meu INSS**: se aparecer "em exigência", o prazo de 45 dias não está correndo contra o INSS — está esperando por você.
+
+## Quanto tempo o INSS está demorando de fato, em 2026
+
+O prazo legal é o limite máximo, mas o tempo real de espera varia com o volume de pedidos e o tipo de benefício. Segundo o **Portal de Transparência Previdenciária** do próprio INSS, a fila de requerimentos pendentes caiu bastante ao longo de 2026: de cerca de 3,07 milhões de pedidos em janeiro para cerca de 1,28 milhão em agosto — uma redução de 59% no período.
+
+Junto com essa queda, o tempo médio nacional de análise também recuou, ficando em torno de **35 dias** em agosto de 2026 — dentro do prazo legal de 45 dias. Por tipo de benefício, a média informada pelo INSS nesse período foi, aproximadamente:
+
+| Tipo de benefício | Tempo médio de análise (ago/2026) |
+|---|---|
+| Salário-maternidade | ~11 dias |
+| Benefícios por incapacidade (ex.: auxílio-doença) | ~30 dias |
+| Aposentadorias | ~33 dias |
+| Benefícios assistenciais (ex.: BPC/LOAS) | ~65 dias |
+
+Esses números são uma fotografia de um mês específico e mudam com frequência — o Portal de Transparência Previdenciária publica dados atualizados todos os meses. Vale conferir o dado mais recente ali antes de usar esses valores como referência exata para o seu caso.
+
+## O que fazer se o prazo de 45 dias passar sem resposta
+
+Se você confirmou no Meu INSS que **não há exigência pendente** e o prazo de 45 dias já passou sem decisão, siga esta ordem:
+
+1. **Confirme o status exato no Meu INSS.** Veja a data de entrada do requerimento, se há alguma pendência listada e a previsão (quando exibida).
+2. **Reclame na Ouvidoria do INSS**, pela Central 135 ou pelo próprio Meu INSS, informando o número do protocolo e a data de entrada. É o canal mais rápido e não tem custo.
+3. **Procure a Defensoria Pública da União**, gratuita, se a reclamação na Ouvidoria não resolver — principalmente se você não tem condições de pagar um advogado.
+4. **Avalie, com orientação jurídica, um mandado de segurança ou ação na Justiça Federal.** Esse caminho costuma ser usado quando dá para provar, só com documentos (protocolo, prazo vencido, ausência de exigência), que o INSS não decidiu no prazo devido — e tende a ser resolvido mais rápido do que esperar a fila administrativa normal.
+
+<Alert tone="warning" title="Silêncio não é aprovação nem negativa automática">
+  Diferente do que circula por aí, passar do prazo de 45 dias não aprova o benefício sozinho, nem o nega. É preciso agir — reclamando, ou buscando a Justiça — para que alguém efetivamente decida o seu pedido.
+</Alert>
+
+## O que esta página não cobre
+
+Este texto trata do prazo de análise do **requerimento inicial** de um benefício. Não entra nesta conta: o prazo para **julgar um recurso** depois de um indeferimento (que segue outro rito, no Conselho de Recursos da Previdência Social), o tempo de espera por **perícia médica** em si — que é uma etapa dentro da análise, não o prazo total — e situações de **revisão de benefício já concedido**, que têm regras próprias de prazo (inclusive de decadência). Os números de tempo médio citados aqui são de um mês específico de 2026 e servem como referência geral, não como promessa de prazo para o seu pedido individual.
+
+Se a demora do seu caso está relacionada a uma perícia médica marcada, veja como funciona a [perícia médica do INSS](/inss/pericia-medica-inss-como-funciona). Se o pedido é por incapacidade, confira [quem tem direito ao auxílio-doença](/inss/auxilio-doenca-quem-tem-direito). E para acompanhar o andamento, consulte o passo a passo de [como consultar o INSS pelo Meu INSS](/inss/como-consultar-o-inss).
