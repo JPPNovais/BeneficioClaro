@@ -93,6 +93,7 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] feriado-trabalhado-direitos — trabalhar em domingo ou feriado sem escala de revezamento: folga compensatória x pagamento em dobro (Súmula 146 do TST), diferença para quem já tem DSR aos domingos `[outros-direitos]`
 - [x] registro-de-ponto-obrigatorio-regras — quem é obrigado a bater ponto (empresas com mais de 20 empregados, art. 74 da CLT), ponto eletrônico x manual x por exceção, e o que fazer se a empresa não registra ou registra errado `[outros-direitos]`
 - [x] multa-do-artigo-467-clt-verbas-incontroversas — a multa de 50% sobre as verbas rescisórias não pagas/não contestadas na primeira audiência (art. 467 da CLT), diferença da multa do art. 477. Publicado em `trabalho` (subtópico `rescisao`), não em `fgts` — o item estava arquivado na seção errada do backlog: o tema não tem relação com FGTS `[rescisao]`
+- [x] licenca-paternidade-quantos-dias — notícia: Lei nº 15.371/2026 (sancionada 31/03/2026) regulamenta a licença-paternidade e cria o salário-paternidade; hoje (2026) ainda vale 5 dias (ou 20 pela Empresa Cidadã), com aumento gradual para 10/15/20 dias a partir de 2027/2028/2029 `[outros-direitos]`
 
 ## FGTS (categoria: fgts)
 
