@@ -132,6 +132,7 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] prazo-revisao-beneficio-inss-decadencia — prazo de decadência de 10 anos para pedir revisão do cálculo do benefício já concedido (art. 103 da Lei 8.213/91), por que não vale para indeferimento/cessação (STF, ADI 6.096), a tese pendente do "10+10" no STJ (Tema 1.370) e como pedir pelo Meu INSS `[inss]`
 - [x] pericia-medica-inss-como-funciona — como funciona a perícia médica do INSS (presencial e por análise documental), o que levar e o que fazer se for negada `[inss]`
 - [x] quanto-tempo-demora-analise-beneficio-inss — prazo legal de 45 dias para análise do pedido (Lei 8.213/91, art. 41-A), o que fazer se atrasar e como acompanhar pelo Meu INSS `[inss]`
+- [x] autonomo-como-contribuir-para-o-inss — contribuinte individual sem CNPJ: plano normal (20%) x simplificado (11%), valores de 2026, o que cada plano garante de aposentadoria e como complementar `[inss]`
 
 ## Finanças do dia a dia (categoria: financas)
 
