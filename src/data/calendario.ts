@@ -37,27 +37,28 @@ export interface Calendario {
 }
 
 export const CALENDARIO: Calendario = {
-  mesReferencia: "outubro de 2026",
-  periodo: "De 19 a 30 de outubro",
-  atualizadoEm: "2026-10-02",
+  mesReferencia: "dezembro de 2026",
+  periodo: "10 de dezembro (data única, excepcional)",
+  atualizadoEm: "2026-12-10",
   fonte: {
-    label: "Bolsa Família terá valor mínimo de R$ 691 a partir de outubro — MDS (gov.br)",
-    href: "https://www.gov.br/mds/pt-br/noticias/bolsa-familia-tera-valor-minimo-de-r-691-a-partir-de-outubro",
+    label: "Bolsa Família terá pagamento antecipado para 10 de dezembro — MDS (gov.br)",
+    href: "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-pagamento-antecipado-para-10-de-dezembro",
   },
-  // Outubro/2026: os últimos 10 dias úteis do mês são 19, 20, 21, 22, 23, 26,
-  // 27, 28, 29 e 30 (outubro não tem feriado nacional; os feriados de 2/11,
-  // 15/11 e 20/11 são de novembro). Final 1 = 19/10; final 0 = 30/10. Também
-  // é o 1º mês com o valor mínimo reajustado para R$ 691 (Decreto 13.120/2026).
+  // Dezembro/2026 é excepcional: a Portaria MDS nº 1.232/2026 (30/11/2026)
+  // unificou o pagamento numa única data para todos os finais de NIS, medida
+  // preventiva ligada ao El Niño (ver /noticias/bolsa-familia-pagamento-unico-dezembro-2026).
+  // Volte ao escalonamento normal por final de NIS a partir de janeiro/2027,
+  // assim que o MDS publicar o calendário do novo ano.
   datas: [
-    { nis: "1", dia: "19 de outubro", iso: "2026-10-19" },
-    { nis: "2", dia: "20 de outubro", iso: "2026-10-20" },
-    { nis: "3", dia: "21 de outubro", iso: "2026-10-21" },
-    { nis: "4", dia: "22 de outubro", iso: "2026-10-22" },
-    { nis: "5", dia: "23 de outubro", iso: "2026-10-23" },
-    { nis: "6", dia: "26 de outubro", iso: "2026-10-26" },
-    { nis: "7", dia: "27 de outubro", iso: "2026-10-27" },
-    { nis: "8", dia: "28 de outubro", iso: "2026-10-28" },
-    { nis: "9", dia: "29 de outubro", iso: "2026-10-29" },
-    { nis: "0", dia: "30 de outubro", iso: "2026-10-30" },
+    { nis: "1", dia: "10 de dezembro", iso: "2026-12-10" },
+    { nis: "2", dia: "10 de dezembro", iso: "2026-12-10" },
+    { nis: "3", dia: "10 de dezembro", iso: "2026-12-10" },
+    { nis: "4", dia: "10 de dezembro", iso: "2026-12-10" },
+    { nis: "5", dia: "10 de dezembro", iso: "2026-12-10" },
+    { nis: "6", dia: "10 de dezembro", iso: "2026-12-10" },
+    { nis: "7", dia: "10 de dezembro", iso: "2026-12-10" },
+    { nis: "8", dia: "10 de dezembro", iso: "2026-12-10" },
+    { nis: "9", dia: "10 de dezembro", iso: "2026-12-10" },
+    { nis: "0", dia: "10 de dezembro", iso: "2026-12-10" },
   ],
 };
