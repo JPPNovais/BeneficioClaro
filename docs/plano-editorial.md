@@ -134,7 +134,7 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] quanto-tempo-demora-analise-beneficio-inss — prazo legal de 45 dias para análise do pedido (Lei 8.213/91, art. 41-A), o que fazer se atrasar e como acompanhar pelo Meu INSS `[inss]`
 - [x] autonomo-como-contribuir-para-o-inss — contribuinte individual sem CNPJ: plano normal (20%) x simplificado (11%), valores de 2026, o que cada plano garante de aposentadoria e como complementar `[inss]`
 - [x] aposentadoria-pessoa-com-deficiencia-regras — Lei Complementar 142/2013: tempo de contribuição por grau (leve/moderado/grave) e aposentadoria por idade aos 60/55 anos, sem alteração pela reforma de 2019 `[inss]`
-- [ ] aposentadoria-professor-regras-especificas — regras próprias da aposentadoria do professor da educação infantil/fundamental/médio (tempo reduzido e, nas transições, idade mínima menor), o que conta como efetivo exercício do magistério `[inss]`
+- [x] aposentadoria-professor-regras-especificas — regras próprias da aposentadoria do professor da educação infantil/fundamental/médio (tempo reduzido e, nas transições, idade mínima menor), o que conta como efetivo exercício do magistério `[inss]`
 - [x] aposentadoria-trabalhador-rural-regras — aposentadoria por idade rural (60 anos homem/55 mulher), sem exigência de carência contributiva formal, comprovação por autodeclaração + documentos e diferença para o segurado urbano `[inss]`
 
 ## Finanças do dia a dia (categoria: financas)
