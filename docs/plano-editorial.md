@@ -165,6 +165,7 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] como-vender-online — marketplaces e redes sociais
 - [x] renda-extra-para-aposentados — o que a lei permite
 - [x] mei-e-carteira-assinada-ao-mesmo-tempo — pode ser MEI e ter carteira assinada ao mesmo tempo? INSS pago nos dois vínculos, FGTS/férias/13º só vêm da CLT, e o que a Lei 7.998/1990 (art. 3º, §4º) diz sobre o seguro-desemprego de quem tem MEI ativo
+- [x] declaracao-anual-mei-dasn-simei — DASN-SIMEI: prazo (31 de maio), o que declarar, passo a passo pelo Portal do Empreendedor/app MEI e a multa de 2% ao mês (mínimo R$ 50) por atraso
 
 ---
 
