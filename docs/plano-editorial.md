@@ -152,6 +152,9 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] pis-pasep-antigo-como-sacar-cotas — cotas esquecidas do antigo Fundo PIS/Pasep (contribuições de 1971 a 1988), como consultar e sacar pelo Repis Cidadão ou app FGTS
 - [x] consignado-clt-como-funciona — margem de 35% do salário para empréstimo consignado de quem tem carteira assinada, Lei 10.820/2003, diferença do consignado do INSS
 - [x] portabilidade-emprestimo-consignado — como trocar o consignado de banco sem perder o desconto em folha, regra do Banco Central e o que comparar antes de portar
+- [x] negativacao-indevida-o-que-fazer — quando a negativação no Serasa/SPC é ilegal (dívida inexistente, paga ou sem aviso prévio), Súmulas 359/385/404 do STJ, como contestar de graça e quando cabe indenização
+- [ ] golpe-do-pix-devolucao-med-como-funciona — Mecanismo Especial de Devolução (Resolução BCB), prazo para contestar um Pix de golpe e como pedir o bloqueio/devolução
+- [ ] cdb-tesouro-direto-poupanca-qual-rende-mais — comparação simples de rendimento para quem tem pouco dinheiro, sem recomendar instituição específica
 
 ## MEI e renda extra (categoria: renda-extra)
 
