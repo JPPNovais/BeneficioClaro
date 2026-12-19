@@ -136,6 +136,7 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] aposentadoria-pessoa-com-deficiencia-regras — Lei Complementar 142/2013: tempo de contribuição por grau (leve/moderado/grave) e aposentadoria por idade aos 60/55 anos, sem alteração pela reforma de 2019 `[inss]`
 - [x] aposentadoria-professor-regras-especificas — regras próprias da aposentadoria do professor da educação infantil/fundamental/médio (tempo reduzido e, nas transições, idade mínima menor), o que conta como efetivo exercício do magistério `[inss]`
 - [x] aposentadoria-trabalhador-rural-regras — aposentadoria por idade rural (60 anos homem/55 mulher), sem exigência de carência contributiva formal, comprovação por autodeclaração + documentos e diferença para o segurado urbano `[inss]`
+- [x] segurado-facultativo-baixa-renda-inss — dona de casa/estudante/desempregado de família de baixa renda no CadÚnico pode contribuir pagando só 5% do salário mínimo (Lei 12.470/2011, código 1929), requisitos cumulativos, o que garante (não conta para tempo de contribuição) e como complementar `[inss]`
 
 ## Finanças do dia a dia (categoria: financas)
 
