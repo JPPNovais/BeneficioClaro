@@ -96,7 +96,7 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] licenca-paternidade-quantos-dias — notícia: Lei nº 15.371/2026 (sancionada 31/03/2026) regulamenta a licença-paternidade e cria o salário-paternidade; hoje (2026) ainda vale 5 dias (ou 20 pela Empresa Cidadã), com aumento gradual para 10/15/20 dias a partir de 2027/2028/2029 `[outros-direitos]`
 - [x] direitos-do-estagiario — Lei 11.788/2008: estágio obrigatório x não obrigatório, bolsa e vale-transporte, carga horária por nível de ensino, recesso de 30 dias (sem terço), por que não há FGTS/13º/INSS automático, e diferença para o Jovem Aprendiz `[outros-direitos]`
 - [x] trabalho-temporario-lei-6019-como-funciona — Lei 6.019/1974 (alterada pela reforma trabalhista): diferença do CLT efetivo e do trabalho intermitente, prazo máximo, direitos garantidos (FGTS, 13º proporcional, férias proporcionais) e quando a empresa de trabalho temporário responde solidariamente `[outros-direitos]`
-- [ ] jornada-parcial-tempo-parcial-clt — art. 58-A da CLT: limites de 26h ou 30h semanais, férias proporcionais pela tabela do art. 130-A quando a jornada é menor, banco de horas no parcial e diferença para a jornada integral `[outros-direitos]`
+- [x] jornada-parcial-tempo-parcial-clt — art. 58-A da CLT: limites de 26h ou 30h semanais, salário/FGTS/13º proporcionais, e por que as férias NÃO seguem mais a extinta tabela do art. 130-A (revogada em 2017): hoje valem os mesmos 30 dias do art. 130 `[outros-direitos]`
 
 ## FGTS (categoria: fgts)
 
