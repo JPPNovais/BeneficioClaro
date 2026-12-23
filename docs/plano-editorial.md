@@ -173,6 +173,9 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] renda-extra-para-aposentados — o que a lei permite
 - [x] mei-e-carteira-assinada-ao-mesmo-tempo — pode ser MEI e ter carteira assinada ao mesmo tempo? INSS pago nos dois vínculos, FGTS/férias/13º só vêm da CLT, e o que a Lei 7.998/1990 (art. 3º, §4º) diz sobre o seguro-desemprego de quem tem MEI ativo
 - [x] declaracao-anual-mei-dasn-simei — DASN-SIMEI: prazo (31 de maio), o que declarar, passo a passo pelo Portal do Empreendedor/app MEI e a multa de 2% ao mês (mínimo R$ 50) por atraso
+- [x] mei-nota-fiscal-pessoa-fisica-2027 — notícia: reforma tributária (LC 214/2025, art. 517) acaba com a dispensa de nota fiscal do MEI para consumidor final pessoa física a partir de 2027; Receita simplifica com a Resolução CGSN 195/2026 (DASN-SIMEI como documento fiscal)
+- [ ] mei-pode-vender-para-outro-estado — MEI e venda interestadual: Nota Fiscal Fácil, DIFAL e o que muda com a reforma tributária na prática do pequeno vendedor online
+- [ ] mei-pode-ter-dois-cnpjs-ou-abrir-filial — pode um MEI ter mais de um negócio/CNPJ? regras de atividade única, filial e quando compensa abrir uma segunda empresa
 
 ---
 
