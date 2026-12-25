@@ -140,6 +140,7 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] aposentadoria-professor-regras-especificas — regras próprias da aposentadoria do professor da educação infantil/fundamental/médio (tempo reduzido e, nas transições, idade mínima menor), o que conta como efetivo exercício do magistério `[inss]`
 - [x] aposentadoria-trabalhador-rural-regras — aposentadoria por idade rural (60 anos homem/55 mulher), sem exigência de carência contributiva formal, comprovação por autodeclaração + documentos e diferença para o segurado urbano `[inss]`
 - [x] segurado-facultativo-baixa-renda-inss — dona de casa/estudante/desempregado de família de baixa renda no CadÚnico pode contribuir pagando só 5% do salário mínimo (Lei 12.470/2011, código 1929), requisitos cumulativos, o que garante (não conta para tempo de contribuição) e como complementar `[inss]`
+- [x] decimo-quarto-salario-inss — notícia: PL 5.592/2026 (dep. André Janones) propõe dobrar o abono anual do INSS; tramitação em estágio inicial e alerta sobre o golpe do falso 14º salário que circula por SMS/WhatsApp `[inss]`
 
 ## Finanças do dia a dia (categoria: financas)
 
