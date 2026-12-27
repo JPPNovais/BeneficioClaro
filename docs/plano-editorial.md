@@ -202,6 +202,7 @@ backlog de `trabalho`, `fgts`, `inss`, `financas` e `renda-extra` estiver vazio.
 - [x] beneficio-primeira-infancia — adicional de R$ 150 por criança até 6 anos `[valores]`
 - [x] bolsa-familia-mora-sozinho — quem mora sozinho tem direito? (notícia: Portaria MDS 1.199/2026 adia entrevista domiciliar até 2027) `[quem-tem-direito]`
 - [x] nao-recebi-bolsa-familia-o-que-fazer — pagamento não caiu na data `[pagamento]`
+- [x] calendario-bolsa-familia-2027 — notícia: Portaria MDS nº 1.243/2026 reduz o calendário de pagamento de 10 para até 4 dias úteis por mês a partir de março/2027; janeiro e fevereiro de 2027 seguem tabela de transição própria `[pagamento]`
 
 ## CadÚnico (categoria: cadunico)
 
