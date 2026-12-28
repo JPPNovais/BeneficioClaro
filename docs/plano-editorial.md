@@ -141,6 +141,7 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] aposentadoria-trabalhador-rural-regras — aposentadoria por idade rural (60 anos homem/55 mulher), sem exigência de carência contributiva formal, comprovação por autodeclaração + documentos e diferença para o segurado urbano `[inss]`
 - [x] segurado-facultativo-baixa-renda-inss — dona de casa/estudante/desempregado de família de baixa renda no CadÚnico pode contribuir pagando só 5% do salário mínimo (Lei 12.470/2011, código 1929), requisitos cumulativos, o que garante (não conta para tempo de contribuição) e como complementar `[inss]`
 - [x] decimo-quarto-salario-inss — notícia: PL 5.592/2026 (dep. André Janones) propõe dobrar o abono anual do INSS; tramitação em estágio inicial e alerta sobre o golpe do falso 14º salário que circula por SMS/WhatsApp `[inss]`
+- [x] bpc-loas-valor-2027 — notícia: Decreto nº 13.219/2026 fixa o salário mínimo de 2027 em R$ 1.743, o que eleva automaticamente o valor do BPC/LOAS e o limite de renda per capita (1/4 do mínimo) de R$ 405,25 para R$ 435,75; inclui o calendário de pagamento de janeiro/2027 divulgado pelo INSS em 8/12/2026 `[inss]`
 
 ## Finanças do dia a dia (categoria: financas)
 
