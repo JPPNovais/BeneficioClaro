@@ -5,18 +5,14 @@
  * e o array `datas`. Dado de pagamento vencido é pior que dado ausente — é a
  * primeira coisa que a pessoa vem conferir.
  *
- * A REGRA OFICIAL (MDS/Caixa) é determinística e permite conferir a tabela:
- * o pagamento cai nos **últimos dez dias úteis** do mês, escalonado pelo final
- * do NIS — final 1 no primeiro dia, final 0 no último. Sábados, domingos e
- * feriados nacionais não contam.
- *
- * ⚠ DUAS EXCEÇÕES que a regra não cobre — sempre confira a fonte oficial:
- *   1. **Dezembro** é antecipado (concentrado no começo do mês).
- *   2. Municípios em **emergência/calamidade** recebem tudo no primeiro dia,
- *      sem escalonamento.
- *
- * Também confira feriados nacionais no mês (ex.: 2/11, 15/11, 20/11, 25/12),
- * que empurram as datas.
+ * A PARTIR DE 2027 (Portaria MDS nº 1.243/2026):
+ *  - Janeiro e fevereiro de 2027 são meses de transição, com quatro dias de
+ *    pagamento: final 1 no primeiro, final 2 no segundo, final 3 no terceiro,
+ *    e finais 4, 5, 6, 7, 8, 9 e 0 no quarto.
+ *  - A partir de março de 2027, também são quatro dias úteis consecutivos:
+ *    1 e 2; 3, 4 e 5; 6, 7 e 8; 9 e 0.
+ *  - Municípios em emergência/calamidade podem ter datas diferentes.
+ * Use sempre o calendário oficial do MDS para conferir as datas de cada mês.
  */
 export interface DiaPagamento {
   /** Último número do NIS, antes do dígito ("0" a "9"). */
@@ -37,28 +33,24 @@ export interface Calendario {
 }
 
 export const CALENDARIO: Calendario = {
-  mesReferencia: "dezembro de 2026",
-  periodo: "10 de dezembro (data única, excepcional)",
-  atualizadoEm: "2026-12-10",
+  mesReferencia: "janeiro de 2027",
+  periodo: "18 a 21 de janeiro",
+  atualizadoEm: "2026-12-29",
   fonte: {
-    label: "Bolsa Família terá pagamento antecipado para 10 de dezembro — MDS (gov.br)",
-    href: "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-pagamento-antecipado-para-10-de-dezembro",
+    label: "Bolsa Família terá calendário de pagamentos concentrado em quatro dias úteis — MDS (gov.br)",
+    href: "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-calendario-de-pagamentos-concentrado-em-quatro-dias-uteis",
   },
-  // Dezembro/2026 é excepcional: a Portaria MDS nº 1.232/2026 (30/11/2026)
-  // unificou o pagamento numa única data para todos os finais de NIS, medida
-  // preventiva ligada ao El Niño (ver /noticias/bolsa-familia-pagamento-unico-dezembro-2026).
-  // Volte ao escalonamento normal por final de NIS a partir de janeiro/2027,
-  // assim que o MDS publicar o calendário do novo ano.
+  // Janeiro/2027 é mês de transição (Portaria MDS nº 1.243/2026).
   datas: [
-    { nis: "1", dia: "10 de dezembro", iso: "2026-12-10" },
-    { nis: "2", dia: "10 de dezembro", iso: "2026-12-10" },
-    { nis: "3", dia: "10 de dezembro", iso: "2026-12-10" },
-    { nis: "4", dia: "10 de dezembro", iso: "2026-12-10" },
-    { nis: "5", dia: "10 de dezembro", iso: "2026-12-10" },
-    { nis: "6", dia: "10 de dezembro", iso: "2026-12-10" },
-    { nis: "7", dia: "10 de dezembro", iso: "2026-12-10" },
-    { nis: "8", dia: "10 de dezembro", iso: "2026-12-10" },
-    { nis: "9", dia: "10 de dezembro", iso: "2026-12-10" },
-    { nis: "0", dia: "10 de dezembro", iso: "2026-12-10" },
+    { nis: "1", dia: "18 de janeiro", iso: "2027-01-18" },
+    { nis: "2", dia: "19 de janeiro", iso: "2027-01-19" },
+    { nis: "3", dia: "20 de janeiro", iso: "2027-01-20" },
+    { nis: "4", dia: "21 de janeiro", iso: "2027-01-21" },
+    { nis: "5", dia: "21 de janeiro", iso: "2027-01-21" },
+    { nis: "6", dia: "21 de janeiro", iso: "2027-01-21" },
+    { nis: "7", dia: "21 de janeiro", iso: "2027-01-21" },
+    { nis: "8", dia: "21 de janeiro", iso: "2027-01-21" },
+    { nis: "9", dia: "21 de janeiro", iso: "2027-01-21" },
+    { nis: "0", dia: "21 de janeiro", iso: "2027-01-21" },
   ],
 };
