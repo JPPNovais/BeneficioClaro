@@ -99,7 +99,7 @@ de `src/config/ferramentas.ts`); siga a "Estrutura do artigo de cálculo" do
 - [x] jornada-parcial-tempo-parcial-clt — art. 58-A da CLT: limites de 26h ou 30h semanais, salário/FGTS/13º proporcionais, e por que as férias NÃO seguem mais a extinta tabela do art. 130-A (revogada em 2017): hoje valem os mesmos 30 dias do art. 130 `[outros-direitos]`
 - [x] direitos-do-comissionista — comissão integra o salário (art. 457, §1º da CLT), garantia do salário mínimo, comissão devida mesmo com inadimplência do cliente (Lei 3.207/1957), DSR (Súmula 27 do TST), hora extra do comissionista puro/misto (Súmula 340 e OJ 397 da SBDI-1) e a média de 12 meses em férias/13º/rescisão `[outros-direitos]`
 - [x] ferias-fracionadas-ate-3-vezes — regras do fracionamento das férias em até 3 períodos após a reforma trabalhista (art. 134, §1º, da CLT): limites (um período de ao menos 14 dias, nenhum menor que 5), quem decide o fracionamento e o que não pode ser fracionado `[ferias-decimo]`
-- [ ] golpe-da-vaga-de-emprego-como-identificar — golpes de "taxa de inscrição", "material de trabalho" ou "curso obrigatório" em vagas falsas, com base em alertas oficiais (Senacon/Procon, Polícia Civil) e o que fazer se já pagou
+- [x] golpe-da-vaga-de-emprego-como-identificar — golpes de "taxa de inscrição", "material de trabalho" ou "curso obrigatório" em vagas falsas, base legal (art. 18 da Lei 6.019/74, art. 171 do CP), canais oficiais de denúncia (158, Delegacia Virtual, Disque 100) e o que fazer se já pagou
 
 ## FGTS (categoria: fgts)
 
